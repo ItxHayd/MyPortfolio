@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=itxhayd&label=Profile%20views&color=0e75b6&style=flat" alt="itxhayd" /></p>
 
-- 🌱 I’m currently mastering **MERN**
+- 🌱 I’m currently mastering **MERN Stack**
 
 - 📫 How to reach me **haydshafqat2@gmail.com**
 
